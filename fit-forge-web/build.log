@@ -1,0 +1,65 @@
+ΓÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\ISHAN AGRAWAL\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\ISHAN AGRAWAL\Desktop\FIT_FORGE\fit-forge-web\package-lock.json
+
+Γû▓ Next.js 16.1.7 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 2 errors:
+./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts:2:1
+Export Camera doesn't exist in target module
+  1 | import { Pose, Results } from '@mediapipe/pose';
+> 2 | import { Camera } from '@mediapipe/camera_utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export class PoseDetector {
+  5 |   private pose: Pose | null = null;
+
+The export Camera was not found in module [project]/Desktop/FIT_FORGE/fit-forge-web/node_modules/@mediapipe/camera_utils/camera_utils.js [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts [Client Component Browser]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Client Component Browser]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts [Client Component SSR]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Client Component SSR]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Server Component]
+
+
+./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts:1:1
+Export Pose doesn't exist in target module
+> 1 | import { Pose, Results } from '@mediapipe/pose';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import { Camera } from '@mediapipe/camera_utils';
+  3 |
+  4 | export class PoseDetector {
+
+The export Pose was not found in module [project]/Desktop/FIT_FORGE/fit-forge-web/node_modules/@mediapipe/pose/pose.js [app-client] (ecmascript).
+The module has no exports at all.
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts [Client Component Browser]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Client Component Browser]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts [Client Component SSR]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Client Component SSR]
+    ./Desktop/FIT_FORGE/fit-forge-web/src/app/workout/page.tsx [Server Component]
+
+
+    at <unknown> (./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts:2:1)
+    at <unknown> (./Desktop/FIT_FORGE/fit-forge-web/src/lib/poseDetection.ts:1:1)
